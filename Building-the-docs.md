@@ -46,3 +46,5 @@ which takes a parameter of `RELEASE_BRANCH` (i.e. `openj9-docs-0.XX.0`).
 This job builds and deploys the release branch to the `master` branch of the [Eclipse OpenJ9 docs GIT repository](https://git.eclipse.org/c/www.eclipse.org/openj9/docs.git/). Changes to the `master`
 branch trigger a publication to the [Eclipse OpenJ9 user documentation site](https://www.eclipse.org/openj9/docs/).
 
+The job also runs a special build of the documentation for offline use and puts a zip (`openj9-docs-0.XX.0.zip`) of this content in the [Downloads](https://github.com/eclipse/openj9-docs/tree/master/downloads) directory of the `openj9-docs` repository (`master`).
+
