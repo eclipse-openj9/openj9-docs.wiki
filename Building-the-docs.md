@@ -20,7 +20,7 @@ required to build and test the user documentation.
 Changes to the image are tested and updated by using a pull request. Typing `Jenkins build container` in a PR that contains Dockerfile changes runs a 
 [pipeline script](https://github.com/eclipse/openj9-docs/blob/master/JenkinsFile_build_container.groovy) that can be used to verify changes. Merging the PR updates the image at Docker hub. 
 
-:pencil: To run the pipeline script, you must be in the approved users list.
+:pencil: To run the pipeline script, you must be listed as an approved user in the Jenkins job.
 
 ## Staging site 
 
@@ -29,7 +29,7 @@ The staging environment is provided on GitHub pages, which is built from the [op
 To stage updated docs, trigger a job from a pull request by typing `Jenkins doc stage` in a comment field. This comment triggers a [pipeline script](https://github.com/eclipse/openj9-docs/blob/master/JenkinsFile_build_doc.groovy) 
 that builds and publishes the content to `https://eclipse.github.io/openj9-docs-staging/<pull_request_number>`.
 
-:pencil: To run the pipeline script, you must be in the approved users list.
+:pencil: To run the pipeline script, you must be listed as an approved user in the Jenkins job.
 
 ## Draft documentation
 
