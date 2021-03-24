@@ -27,14 +27,14 @@ Changes to the image are tested and updated by using a pull request. Typing `Jen
 The staging environment is provided on GitHub pages, which is built from the [openJ9-docs-staging repository](https:/github.com/eclipse/openj9-docs-staging).
 
 To stage updated docs, trigger a job from a pull request by typing `Jenkins doc stage` in a comment field. This comment triggers a [pipeline script](https://github.com/eclipse/openj9-docs/blob/master/JenkinsFile_build_doc.groovy) 
-that builds and publishes the content to `https://eclipse.github.io/openj9-docs-staging/<pull_request_number>`.
+that builds and publishes the content to `https://eclipse.github.io/openj9-docs-staging/<pull_request_number>`. The pipeline script injects some HTML into the `theme/base.html` file so that a banner is displayed on every page to distinguish it from the production documentation. If MkDocs and material are updated, you must copy across a new `theme/base.html` file from the material source.
 
 :pencil: To run the pipeline script, you must be listed as an approved user in the Jenkins job.
 
 ## Draft documentation
 
 When a pull request is reviewed and approved, the PR is merged by a committer. The merge job triggers a [pipeline script](https://github.com/eclipse/openj9-docs/blob/master/JenkinsFile_build_doc.groovy)
-that builds and publishes the documentation to the [Draft OpenJ9 user documentation](https://eclipse.github.io/openj9-docs/).
+that builds and publishes the documentation to the [Draft OpenJ9 user documentation](https://eclipse.github.io/openj9-docs/). This pipeline script also injects some HTML into the `theme/base.html` file so that a banner is displayed on every page to distinguish it from the production documentation. If MkDocs and material are updated, you must copy across a new `theme/base.html` file from the material source.
 
 ## Published documentation
 
