@@ -14,11 +14,11 @@ The user documentation jobs use Docker containers that run from an image that is
 
 ### Building the Docker image
 
-The image is built from the [`buildenv/DockerFile`](https://github.com/eclipse/openj9-docs/blob/master/buildenv/Dockerfile), which contains all the components 
-required to build and test the user documentation. 
+The image is built from the [`buildenv/DockerFile`](https://github.com/eclipse/openj9-docs/blob/master/buildenv/Dockerfile), which contains all the components required to build and test the user documentation. 
 
-Changes to the image are tested and updated by using a pull request. Typing `Jenkins build container` in a PR that contains Dockerfile changes runs a 
-[pipeline script](https://github.com/eclipse/openj9-docs/blob/master/JenkinsFile_build_container.groovy) that can be used to verify changes. Merging the PR updates the image at Docker hub. 
+Changes to the image are tested and updated by using a pull request. Typing `Jenkins build container` in a PR that contains Dockerfile changes runs a [pipeline script](https://github.com/eclipse/openj9-docs/blob/master/JenkinsFile_build_container.groovy) that pushes a new Docker image to Docker Hub with a tag name that matches the PR number. You can pull this image and run a local build of the documentation source to verify changes. When verified, merge the PR and run [Build-Doc-Docker_Container](https://ci.eclipse.org/openj9/view/Website-Doc/job/Build-Doc-Docker_Container/) to update the image at Docker hub. 
+
+:warning: When updating the container to use later versions of MkDocs and MkDocs-material, changes might be required to CSS and javascript files. 
 
 :pencil: To run the pipeline script, you must be listed as an approved user in the Jenkins job.
 
