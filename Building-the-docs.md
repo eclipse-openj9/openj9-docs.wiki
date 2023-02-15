@@ -43,7 +43,7 @@ When the documentation for an OpenJ9 release is ready to publish (ie it's comple
 At the appropriate time, this branch is published to the Eclipse website by running the [Build-Doc-Push_to_Eclipse](https://openj9-jenkins.osuosl.org/view/Website-Doc/job/Build-Doc-Push_to_Eclipse/) job, 
 which takes a parameter of `RELEASE_BRANCH` (i.e. `openj9-docs-0.XX.0`).
 
-This job builds and deploys the release branch to the `master` branch of the [Eclipse OpenJ9 docs GIT repository](https://git.eclipse.org/c/www.eclipse.org/openj9/docs.git/). Changes to the `master`
+This job builds and deploys the release branch to the `main` branch of the [Eclipse OpenJ9 docs GIT repository](https://github.com/eclipse-openj9/openj9-website-publish). Changes to the `main`
 branch trigger a publication to the [Eclipse OpenJ9 user documentation site](https://www.eclipse.org/openj9/docs/).
 
 The job also runs a special build of the documentation for offline use and puts a zip (`openj9-docs-0.XX.0.zip`) of this content in the [Downloads](https://github.com/eclipse-openj9/openj9-docs/tree/master/downloads) directory of the `openj9-docs` repository (`master`). The special build adds a string to the MkDocs configuration file (`mkdocs.yml`) to set `use_directory_urls: false`, which is configured by the pipeline script during a merge request.
