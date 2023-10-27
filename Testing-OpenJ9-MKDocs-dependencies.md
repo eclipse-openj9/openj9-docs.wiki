@@ -24,7 +24,7 @@ The Docker image is built (by jobs in the Eclipse OpenJ9 Jenkins build server) f
    mkdocs-material
    mkdocs-macros-plugin
    ```
-- `requirements.txt`: This text file lists the software dependencies (and their levels) that the packages that are specified in `requirements.in` require. The file is generated automatically from `requirements.in` by using the python `pip-tools` command. Example snippet:
+- `requirements.txt`: This text file lists the software dependencies (and their levels) that the packages that are specified in `requirements.in` require. The file is generated automatically from `requirements.in` by using the python `pip-tools` package. Example snippet:
 
    ```
    # Mkdocs build dependencies pinned
@@ -178,7 +178,7 @@ Here's a list (not necessarily exhaustive) of things to check. Compare the test 
 - Bulleted lists
 - Codeph and codeblock-style text (including, in IBM Docs only: copy icon, horizontal scrollbar, and the fancy drop-down sample in the JVMTI topic)
 - Content within tables (for example, code, icons)
-- Definition lists. The markup for these lists is a colon followed by a space at the beginning of a line in the .md file.
+- Definition lists. The markup for these lists is a colon followed by a space at the beginning of a line in the .md file. For an example, see the [Java Virtual Machine Tool Interface](https://github.com/eclipse-openj9/openj9-docs/blob/master/docs/interface_jvmti.md) topic.
 - Trademark symbols
 - Italics
 - Bold text
