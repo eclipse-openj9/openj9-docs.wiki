@@ -1,4 +1,4 @@
-# Testing OpenJ9 MKDocs dependencies
+# Testing OpenJ9 MkDocs dependencies
 
 ## Before you begin
 - You must have access to an Ubuntu system. The production builds run on Ubuntu so test builds must also use that operating system at the same level (see the `FROM ubuntu:` line in the [`Dockerfile`](https://github.com/eclipse-openj9/openj9-docs/blob/master/buildenv/Dockerfile) for the level that is used by the production OpenJ9 doc builds).
