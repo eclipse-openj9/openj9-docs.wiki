@@ -147,7 +147,7 @@ Sometimes, changes to the software levels require corresponding changes in the s
 4. Copy the base theme file from mkdocs-material into the docs build to confirm the current location of the base theme file:
 
    ```
-   cp /myenv/lib/python3.10/site-packages/material/templates/base.html theme/base.html
+   cp /myenv/lib/python3.12/site-packages/material/templates/base.html theme/base.html
    ```
 
 5. From the `docs/openj9-docs` directory, run an MkDocs build with verbose output:
