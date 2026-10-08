@@ -186,6 +186,11 @@ Sometimes, changes to the software levels require corresponding changes in the s
 4. Copy the base theme file from mkdocs-material into the docs build to confirm the current location of the base theme file:
 
    ```
+   cp /myenv/lib/python3.10/site-packages/material/templates/base.html theme/base.html
+   ```
+Check the Python version in this and update this command with the relevant version. For example,
+
+   ```
    cp /myenv/lib/python3.12/site-packages/material/templates/base.html theme/base.html
    ```
 
@@ -248,4 +253,4 @@ This build uses the same pipeline script as mentioned in "Updating and running t
 
    When the image is available on docker hub, the [staging](https://openj9-jenkins.osuosl.org/view/Website-Doc/job/Build-Doc-Push_to_ghpages/) and [build](https://openj9-jenkins.osuosl.org/view/Website-Doc/job/Build-Doc-Push_to_Eclipse/) jobs can use it.
 
-3. Update the source files with any fixes that you had to make. Again, you might already have a relevant PR if you chose to create test files by updating the repo. When you add a comment of "Jenkins doc stage", the build should use the new Docker image from docker hub, and any changes that you made should be visible. The aim is for the docs to look the same as before, but if you changed some css, for example, you should be able to see that by using the browser's inspection tools. You can then do a final check and merge the PR.
+3. Update the source files with any fixes that you had to make. Again, you might already have a relevant PR if you chose to create test files by updating the repo. When you add a comment of "Jenkins doc stage", the build should use the new Docker image from docker hub, and any changes that you made should be visible. The aim is for the docs to look the same as before, but if you changed some CSS, for example, you should be able to see that by using the browser's inspection tools. You can then do a final check and merge the PR.
