@@ -188,9 +188,7 @@ Sometimes, changes to the software levels require corresponding changes in the s
    ```
    cp /myenv/lib/python3.10/site-packages/material/templates/base.html theme/base.html
    ```
-
 Check the Python version in this and update this command with the relevant version. For example,
-
    ```
    cp /myenv/lib/python3.12/site-packages/material/templates/base.html theme/base.html
    ```
